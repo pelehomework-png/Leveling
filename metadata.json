@@ -1,0 +1,5 @@
+{
+  "name": "Minimalist Bubble Level",
+  "description": "A precise and minimalist digital bubble level tool using device orientation sensors.",
+  "requestFramePermissions": []
+}
